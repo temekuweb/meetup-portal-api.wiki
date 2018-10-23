@@ -3,7 +3,7 @@ Backend specifications
 Byron Coughlin
 Created Oct. 17, 2018
 Description
-Document specifications to create the backend for the Meetup-Portal_API backend. Generations of app, services and hooks. Also framework and resources needed to create a full functioning backend. 
+Document specifications to create the backend for the Meetup-Portal_API backend. Generation of app, services and hooks. Also framework and resources needed to create a full functioning backend. 
 App
 
 When running feathers generate app use following information
@@ -22,17 +22,17 @@ directories: { lib: src,  test: test/ }
 engines: {node ^8.0.0, yarn: >= 0.18.0}
 
 Framework
-Node.js – Open source server enviroment. Uses javascript on the server
-Featherjs – Open source REST and realtime API layer. Feathers is a set of tools and an architecture pattern that make it easy to create scalable REST APIs and real-time applications. 
+Node.js – Open source server environment. Uses javascript on the server
+Feathersjs – Open source REST and realtime API layer. Feathers is a set of tools and an architecture pattern that make it easy to create scalable REST APIs and real-time applications. 
 MongoDb - MongoDB is a document database. 
-Mongoose - Mongoose provides a straight-forward, schema-based solution to model your application data. It
-JSON Web Token (JWT) open standard to be used to securely transmit authorization infomation
+Mongoose - Mongoose provides a straight-forward, schema-based solution to model your application data.
+JSON Web Token (JWT) open standard to be used to securely transmit authorization information
 
+
+                                        Authentication
 
 Authentication
-
-Authentication
-JSON Web Token (JWT) open standard to be used to securely transmit authorization infomation between parties as a JSON object. The information will be digitally signed. Once the user is logged in, each subsequent request will be will include JWT. 
+JSON Web Token (JWT) open standard to be used to securely transmit authorization information between parties as a JSON object. The information will be digitally signed. Once the user is logged in, each subsequent request will include JWT. 
 
 When running feathers generate authentication enter following information
 Provider: Username + Password (local)
@@ -40,16 +40,19 @@ entity service: users
 kind of service: mongoose
 connection string mongodb://localhost:27017/meetup_portal_api
 
-Services
+                       Services
 Users
 Automatically created when authentication is generated
-Profile
+
+ProfileServices
 Type: mongoose
 name: profile
 path: /profile
 authenticate: yes
+
 Registration
-User clicks registration button registration page opens allowing user to register. The registration page calls users service.  Before: create [authenticate, gravatar]
+User clicks registration button registration page opens allowing user to register. The registration page calls users service.  
+Before: create [authenticate, gravatar]
 
 service: users
 Params:
