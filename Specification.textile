@@ -2,9 +2,12 @@ Meetup-Portal-API
 Backend specifications
 Byron Coughlin
 Created Oct. 17, 2018
-Description
+
+**Description**
 Document specifications to create the backend for the Meetup-Portal_API backend. Generation of app, services and hooks. Also framework and resources needed to create a full functioning backend. 
 App
+
+***
 
 When running feathers generate app use following information
 
@@ -118,10 +121,6 @@ Password
 Returns 
 200 - Email sent
 400 - Email doesn’t exist
-
-
-
-
 
 
 
